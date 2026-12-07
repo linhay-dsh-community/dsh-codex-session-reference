@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "引用 Codex 对话",
+    "description": "在当前对话里直接引用本机 Codex 会话，不把它导入成新的 DSH 会话。"
+  }
+}

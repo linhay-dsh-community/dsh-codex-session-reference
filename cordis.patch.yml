@@ -1,0 +1,6 @@
+- insert:
+    - id: codex-session-reference
+      name: '@linhey/dsh-codex-session-reference'
+      config:
+        maxExcerptChars: 12000
+        maxReferences: 3
